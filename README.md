@@ -24,7 +24,7 @@
         ㅤ<br>
         [+ sign my bf's ata cuz i got his git flagged (oops)](https://super-h4ck3r-3000.atabook.org)<br>
         ㅤ<br>
-        <img src="https://files.catbox.moe/9uvani.gif" width="380" height="~" alt="BANNER"><br>
+        <img src="https://files.catbox.moe/9uvani.gif" width="370" height="~" alt="BANNER"><br>
         ㅤ<br>
         $\color{#d6d0c1}{\textsf{<}}$ [my star](https://github.com/GET-H4XX3D) $\color{#d6d0c1}{\textsf{3}}$<br>
         $\color{#45433F}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
