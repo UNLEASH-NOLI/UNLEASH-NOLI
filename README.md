@@ -30,7 +30,7 @@
         $\color{#45433F}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         $\color{#d6d0c1}{\textsf{DEVOTEES}}$<br>
         [@VlSCARTE](https://github.com/VlSCARTE)ㅤ[@elliotbuilder](https://github.com/elliotbuilder)ㅤ[@call-the-d0ctor](https://github.com/call-the-d0ctor)<br>
-        [@echo-onslaught](https://github.com/echo-onslaught)ㅤ[@inhumane-me](https://github.com/inhumane-me)<br>
+        [@MelodiesofTales](https://github.com/MelodiesofTales)ㅤ[@echo-onslaught](https://github.com/echo-onslaught)ㅤ[@inhumane-me](https://github.com/inhumane-me)<br>
         ㅤ<br>
       </th>
     </table>
