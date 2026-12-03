@@ -17,8 +17,8 @@
         ㅤ<br>
         <img src="https://files.catbox.moe/wy2jil.png" width="150" height="~" alt="VOID STAR"><br>
         ㅤ<br>
-        $\color{#d6d0c1}{\textsf{NOLI}}$ $\color{#7d796f}{\textsf{ㅤ✦ㅤ}}$ $\color{#d6d0c1}{\textsf{NULL}}$<br>
-        $\color{#858585}{\textsf{he/himㅤ18ㅤmasc terms}}$<br>
+        $\color{#d6d0c1}{\textsf{NOLI}}$ $\color{#45433F}{\textsf{ㅤ✦ㅤ}}$ $\color{#d6d0c1}{\textsf{NULL}}$<br>
+        $\color{#7D796F}{\textsf{he/himㅤ18ㅤmasc terms}}$<br>
         [新book](https://void-star.atabook.org)ㅤ[byi & dni(.cc)](https://pronouns.cc/@TEMPEST)ㅤ[straw.page](https://void-star.straw.page)<br>
         [MERRY CHRISTMAS! 🎄 COLOR MY TREE](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z)<br>
         ㅤ<br>
@@ -26,9 +26,9 @@
         ㅤ<br>
         <img src="https://files.catbox.moe/9uvani.gif" width="350" height="~" alt="BANNER"><br>
         ㅤ<br>
-        $\color{#B3B3B3}{\textsf{<}}$ [my star](https://github.com/GET-H4XX3D) $\color{#B3B3B3}{\textsf{3}}$<br>
-        $\color{#4C4C4C}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
-        $\color{#B3B3B3}{\textsf{devotees}}$<br>
+        $\color{#d6d0c1}{\textsf{<}}$ [my star](https://github.com/GET-H4XX3D) $\color{#d6d0c1}{\textsf{3}}$<br>
+        $\color{#45433F}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
+        $\color{#d6d0c1}{\textsf{devotees}}$<br>
         [@VlSCARTE](https://github.com/VlSCARTE)ㅤ[@elliotbuilder](https://github.com/elliotbuilder)ㅤ[@call-the-d0ctor](https://github.com/call-the-d0ctor)<br>
         [@echo-onslaught](https://github.com/echo-onslaught)<br>
         ㅤ<br>
@@ -44,13 +44,13 @@
     <tr align="center"></tr>
       <th>
         ㅤ<br>
-        $\color{#B3B3B3}{\textsf{NOMINATIONS}}$<br>
-        $\color{#4C4C4C}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
+        $\color{#d6d0c1}{\textsf{NOMINATIONS}}$<br>
+        $\color{#45433F}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         [@THE-TEMPIST](https://github.com/THE-TEMPIST)ㅤ[@ponytowns-rewards](https://github.com/ponytowns-rewards)ㅤ[@knox-event](https://github.com/knox-event)<br>
         [@piddlesjet](https://github.com/piddlesjet)ㅤ[@pt-everypony](https://github.com/pt-everypony)ㅤ[@music-town](https://github.com/music-town)<br>
         [@marvelous-pt](https://github.com/marvelous-pt)<br>
         $\color{#4C4C4C}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
-        $\color{#B3B3B3}{\textsf{(THANK YOU!)}}$<br>
+        $\color{#d6d0c1}{\textsf{THANK YOU!}}$<br>
         ㅤ<br>
       </th>
     </table>
