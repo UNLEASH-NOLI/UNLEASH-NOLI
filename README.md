@@ -15,7 +15,7 @@
         ㅤ<br>
         <img src="https://api.visitorbadge.io/api/visitors?path=UNLEASH-NOLI&label=void cult&labelColor=000000&countColor=000000&style=flat"><br>
         ㅤ<br>
-        <img src="https://files.catbox.moe/h3x9mn.png" width="150" height="~" alt="VOID STAR"><br>
+        <img src="https://files.catbox.moe/wy2jil.png" width="150" height="~" alt="VOID STAR"><br>
         ㅤ<br>
         $\color{#d6d0c1}{\textsf{NOLI}}$ $\color{#7d796f}{\textsf{ㅤ✦ㅤ}}$ $\color{#d6d0c1}{\textsf{NULL}}$<br>
         $\color{#858585}{\textsf{he/himㅤ18ㅤmasc terms}}$<br>
