@@ -17,7 +17,7 @@
         ㅤ<br>
         <img src="https://files.catbox.moe/h3x9mn.png" width="150" height="~" alt="VOID STAR"><br>
         ㅤ<br>
-        $\color{#B3B3B3}{\textsf{NOLI}}$ $\color{#4C4C4C}{\textsf{ㅤ✦ㅤ}}$ $\color{#B3B3B3}{\textsf{NULL}}$<br>
+        $\color{#d6d0c1}{\textsf{NOLI}}$ $\color{#7d796f}{\textsf{ㅤ✦ㅤ}}$ $\color{#d6d0c1}{\textsf{NULL}}$<br>
         $\color{#858585}{\textsf{he/himㅤ18ㅤmasc terms}}$<br>
         [新book](https://void-star.atabook.org)ㅤ[byi & dni(.cc)](https://pronouns.cc/@TEMPEST)ㅤ[straw.page](https://void-star.straw.page)<br>
         [MERRY CHRISTMAS! 🎄 COLOR MY TREE](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z)<br>
