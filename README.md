@@ -48,9 +48,9 @@
         $\color{#45433f}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         [@THE-TEMPIST](https://github.com/THE-TEMPIST)ㅤ[@ponytowns-rewards](https://github.com/ponytowns-rewards)ㅤ[@knox-event](https://github.com/knox-event)<br>
         [@piddlesjet](https://github.com/piddlesjet)ㅤ[@pt-everypony](https://github.com/pt-everypony)ㅤ[@music-town](https://github.com/music-town)<br>
-        [@marvelous-pt](https://github.com/marvelous-pt)<br>
+        [@marvelous-pt](https://github.com/marvelous-pt)ㅤ[@juminotown](https://github.com/juminotown)<br>
         $\color{#45433f}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
-        $\color{#888479}{\textsf{THANK YOU!}}$<br>
+        $\color{#888479}{\textsf{Thank You!}}$<br>
         ㅤ<br>
       </th>
     </table>
