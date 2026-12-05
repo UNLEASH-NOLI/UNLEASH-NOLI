@@ -27,10 +27,11 @@
         <img src="https://files.catbox.moe/9uvani.gif" width="365" height="~" alt="BANNER"><br>
         ㅤ<br>
         $\color{#d6d0c1}{\textsf{<}}$ [my star](https://github.com/GET-H4XX3D) $\color{#d6d0c1}{\textsf{3}}$<br>
+        $\color{#d6d0c1}{\textsf{♡}}$ [marcy](https://github.com/VlSCARTE)ㅤ[ellie](https://github.com/elliotbuilder) $\color{#d6d0c1}{\textsf{♡}}$<br>
         $\color{#45433F}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         $\color{#d6d0c1}{\textsf{DEVOTEES}}$<br>
-        [@VlSCARTE](https://github.com/VlSCARTE)ㅤ[@elliotbuilder](https://github.com/elliotbuilder)ㅤ[@call-the-d0ctor](https://github.com/call-the-d0ctor)<br>
-        [@MelodiesofTales](https://github.com/MelodiesofTales)ㅤ[@echo-onslaught](https://github.com/echo-onslaught)ㅤ[@inhumane-me](https://github.com/inhumane-me)<br>
+        [@call-the-d0ctor](https://github.com/call-the-d0ctor)ㅤ[@MelodiesofTales](https://github.com/MelodiesofTales)<br>
+        [@echo-onslaught](https://github.com/echo-onslaught)ㅤ[@inhumane-me](https://github.com/inhumane-me)<br>
         ㅤ<br>
       </th>
     </table>
