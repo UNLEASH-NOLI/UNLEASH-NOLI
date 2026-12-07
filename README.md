@@ -22,8 +22,6 @@
         [新book](https://void-star.atabook.org)ㅤ[byi & dni(.cc)](https://pronouns.cc/@void-star)ㅤ[straw.page](https://void-star.straw.page)<br>
         [MERRY CHRISTMAS! 🎄 COLOR MY TREE](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z)<br>
         ㅤ<br>
-        [+ sign my bf's ata cuz i got his git flagged (oops)](https://super-h4ck3r-3000.atabook.org)<br>
-        ㅤ<br>
         <img src="https://files.catbox.moe/9uvani.gif" width="365" height="~" alt="BANNER"><br>
         ㅤ<br>
         $\color{#d6d0c1}{\textsf{<}}$ [my star](https://github.com/GET-H4XX3D) $\color{#d6d0c1}{\textsf{3}}$<br>
