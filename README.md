@@ -24,7 +24,7 @@
         ㅤ<br>
         <img src="https://files.catbox.moe/9uvani.gif" width="365" height="~" alt="BANNER"><br>
         ㅤ<br>
-        $\color{#d6d0c1}{\textsf{<}}$ [my star](https://github.com/GET-H4XX3D) $\color{#d6d0c1}{\textsf{3}}$<br>
+        $\color{#d6d0c1}{\textsf{<}}$ [my star](https://github.com/GET-HAXX3D) $\color{#d6d0c1}{\textsf{3}}$<br>
         $\color{#45433F}{\textsf{⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯}}$<br>
         $\color{#d6d0c1}{\textsf{DEVOTEES}}$<br>
         [@VlSCARTE](https://github.com/VlSCARTE)ㅤ[@elliotbuilder](https://github.com/elliotbuilder)ㅤ[@call-the-d0ctor](https://github.com/call-the-d0ctor)<br>
