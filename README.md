@@ -19,7 +19,7 @@
         ㅤ<br>
         $\color{#d6d0c1}{\textsf{NOLI}}$ $\color{#45433f}{\textsf{ㅤ✦ㅤ}}$ $\color{#d6d0c1}{\textsf{NULL}}$<br>
         $\color{#888479}{\textsf{he/himㅤ18ㅤmasc terms}}$<br>
-        [新book](https://void-star.atabook.org)ㅤ[byi & dni(.cc)](https://pronouns.cc/@TEMPEST)ㅤ[straw.page](https://void-star.straw.page)<br>
+        [新book](https://void-star.atabook.org)ㅤ[byi & dni(.cc)](https://pronouns.cc/@void-star)ㅤ[straw.page](https://void-star.straw.page)<br>
         [MERRY CHRISTMAS! 🎄 COLOR MY TREE](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z)<br>
         ㅤ<br>
         [+ sign my bf's ata cuz i got his git flagged (oops)](https://super-h4ck3r-3000.atabook.org)<br>
